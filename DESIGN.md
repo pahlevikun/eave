@@ -55,7 +55,7 @@ Use native motion by default. The overflow preview uses a 100 ms opacity transit
 
 ## Identity and assets
 
-The selected mark is an architectural overhang forming an E. Use [brand-mark.svg](assets/brand-mark.svg) for the transparent symbol, [icon.svg](assets/icon.svg) for the square identity and [logo.svg](assets/logo.svg) for the banner. [The brand brief](assets/kit/brand-brief.md) records alternatives and color provenance.
+The selected mark is an architectural overhang forming an E. Use [brand-mark.svg](assets/brand-mark.svg) for the transparent symbol, [icon.svg](assets/icon.svg) for the squircle identity and [logo.svg](assets/logo.svg) for the banner. [The brand brief](assets/kit/brand-brief.md) records alternatives and color provenance.
 
 Native resources are `assets/Eave.icns` and the transparent 18-point `assets/status-mark.pdf`. The menu bar PDF is a template image so macOS supplies the foreground color. Do not use the colored square icon as a status item.
 
