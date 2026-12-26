@@ -1,0 +1,23 @@
+{
+  "product": "Eave",
+  "id": "eave",
+  "selection": "A",
+  "tagline": "Scripts in your menu bar",
+  "workflow": [
+    "Write",
+    "Schedule",
+    "Run"
+  ],
+  "colors": [
+    "#555648",
+    "#232720",
+    "#171b21",
+    "#ebebe4"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "darkIconColors": [
+    "#353c35",
+    "#181f1d"
+  ]
+}
